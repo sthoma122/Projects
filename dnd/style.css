@@ -1,4 +1,3 @@
-/* # is for id */
 #intro {
     text-align: center;
     border: 5em;
@@ -16,17 +15,14 @@
     border: 2px solid black;
     margin: 20px;
     background-color: bisque;
-    /* height: 100%; */
-    /* flex-grow: 1; */
+    padding-bottom: 10px;
 }
 
 #inner_part {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    /* border: 2px solid black; */
     gap: 10px;
-    /* background-color: bisque; */
 }
 
 #inner_part div {
@@ -37,7 +33,6 @@
     max-width: 400px;
     max-height: 300px;
     overflow-y: auto;
-    /* min-width: 400px; */
     scrollbar-gutter: stable both-edges;
 }
 
@@ -52,17 +47,12 @@ input[type="checkbox"] {
 
 #inner_part #spells label {
     text-align: left;
-    /* float left is what i needed to move the stuff to the left */
-    /* float: left; */
 }
 
 #inner_part #abil {
     text-align: left;
     width: 400px;
     height: 300px;
-    /* idk if this actually helps reduce the scrollbar movement */
-    /* padding-right: calc(-1 * (100vw - 100%)); */
-    /* scrollbar-gutter: stable both-edges; */
 }
 
 #inner_part #abil h3{
